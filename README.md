@@ -110,7 +110,7 @@ Understanding Reinforcement Learning from Human Feedback (RLHF) and LLM alignmen
 By the end of this section, you will have a comprehensive understanding of how to build, train, fine-tune, evaluate, and optimize LLMs, equipped with the knowledge and practical skills to develop high-performing models tailored to specific needs.
 
 
-### [1. Best Resources on Building Datasets to Train LLMs](https://open.substack.com/pub/todatabeyond/p/best-resources-on-building-datasets?utm_campaign=post-expanded-share&utm_medium=web) ###
+### [1. Best Resources on Building Datasets to Train LLMs](https://todatabeyond.com/blog/best-resources-on-building-datasets-to-train-llms) ###
 
 Large language models (LLMs), such as OpenAI’s GPT series and Google’s Bard, are driving profound technological changes. Recently, with the emergence of open-source large model frameworks like LlaMa and ChatGPT, training an LLM is no longer the exclusive domain of resource-rich companies.
 Training LLMs by small organizations or individuals has become an important interest in the open-source community, with some notable works including Alpaca, Vicuna, and Luotuo.
@@ -157,7 +157,7 @@ Enhancing the performance of the LLM and RAG systems depends on efficiently proc
 2. [Preprocessing Unstructured Data for LLM Applications](https://www.deeplearning.ai/short-courses/preprocessing-unstructured-data-for-llm-applications/)
 
 --------------------------------------------------
-### [2. Practical Guide to LLM Fine-Tuning ](https://open.substack.com/pub/todatabeyond/p/mastering-large-language-model-llm?utm_campaign=post-expanded-share&utm_medium=web) ###
+### [2. Practical Guide to LLM Fine-Tuning ](https://todatabeyond.com/blog/mastering-large-language-model-llm-fine-tuning-top-learning-resources) ###
 
 Large language models (LLMs) have transformed the field of natural language processing with their advanced capabilities and highly sophisticated solutions.
 These models, trained on massive datasets of text, perform a wide range of tasks, including text generation, translation, summarization, and question-answering. But while LLMs are powerful tools, they’re often incompatible with specific tasks or domains.
@@ -227,7 +227,7 @@ This section provides a roadmap to navigate these notebooks, making it an essent
 14. [Finetuning Mistral-7b using Autotrain Advanced](https://colab.research.google.com/github/ashishpatel26/LLM-Finetuning/blob/main/14.Finetuning_Mistral_7b_Using_AutoTrain.ipynb)
 
 --------------------------------------------------
-### [3. Best Resources to Learn & Understand Evaluating LLMs](https://open.substack.com/pub/todatabeyond/p/best-resources-to-learn-and-understand?utm_campaign=post-expanded-share&utm_medium=web)  ###
+### [3. Best Resources to Learn & Understand Evaluating LLMs](https://todatabeyond.com/blog/best-resources-to-learn-and-understand-evaluating-llms)  ###
 As LLMs continue to play a vital role in both research and daily use, their evaluation becomes increasingly critical, not only at the task level but also at the societal level, for a better understanding of their potential risks. Over the past years, significant efforts have been made to examine LLMs from various perspectives.
 This section presents a comprehensive set of resources that will help you understand LLM evaluation, starting from what to evaluate, where to evaluate, and how to evaluate.
 
@@ -294,7 +294,7 @@ With a robust automated testing pipeline, you’ll be able to isolate bugs befor
 
 
 --------------------------------------------------
-### [4. Overview of LLM Quantization Techniques & Where to Learn Each of Them?](https://open.substack.com/pub/todatabeyond/p/overview-of-llm-quantization-techniques?utm_campaign=post-expanded-share&utm_medium=web) ###
+### [4. Overview of LLM Quantization Techniques & Where to Learn Each of Them?](https://todatabeyond.com/blog/overview-of-llm-quantization-techniques-and-where-to-learn-each-of-them) ###
 
 Model Quantization enhances the efficiency of large language models (LLMs) by representing their parameters in low-precision data types. This article presents an overview of LLM quantization techniques and resources for learning each of them.
 This section covers different quantization methods, including GGUF, AWQ, PTQ, GPTQ, and QAT, elucidating their mechanisms and applications in LLM optimization. Each sub-section provides learning resources, including tutorials, specifications, and practical guides, facilitating a deeper understanding of the quantization techniques. This section serves as a comprehensive guide for individuals interested in exploring LLM quantization, offering insights into various techniques and resources for continued learning and professional development.
@@ -388,7 +388,7 @@ Quantization Aware Training (QAT) aims at computing scale factors during trainin
 
 
 --------------------------------------------------
-### [5. Top Resources to Learn & Understand RLHF & LLM Alignment](https://open.substack.com/pub/todatabeyond/p/top-resources-to-learn-and-understand?utm_campaign=post-expanded-share&utm_medium=web)
+### [5. Top Resources to Learn & Understand RLHF & LLM Alignment](https://todatabeyond.com/blog/top-resources-to-learn-and-understand-rlhf)
 
 Reinforcement Learning from Human Feedback (RLHF) has become one of the main building blocks of building chatbots and large language applications. This section aims to provide you with a curated list of top resources that will help you learn and understand RLHF in depth. Whether you are a researcher, developer, or simply curious about this exciting field, this compilation of blogs, videos, talks, and research papers will serve as a comprehensive guide on RLHF.
 
@@ -422,7 +422,7 @@ RLHF is used in the development of chatbots to enhance their performance and imp
 3. [Training language models to follow instructions with human feedback by OpenAI:](https://arxiv.org/abs/2203.02155) In this paper, the authors show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning them with human feedback. Starting with labeler-written prompts and prompts submitted through the OpenAI API, they collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. They then collect a dataset of rankings of model outputs, which they use to fine-tune this supervised model further using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on the prompt distribution, outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters. Moreover, InstructGPT models show improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets. Even though InstructGPT still makes simple mistakes, the results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent.
 
 
-### [6. Best Resources to Build & Understand Vision Language Models](https://open.substack.com/pub/todatabeyond/p/best-resources-to-build-and-understand?utm_campaign=post-expanded-share&utm_medium=web) ###
+### [6. Best Resources to Build & Understand Vision Language Models](https://todatabeyond.com/blog/best-resources-to-build-and-understand-vision-language-models) ###
 
 Vision-Language Models (VLMs) lie at the intersection of computer vision and natural language processing, enabling systems to understand and generate language grounded in visual context.
 These models power a wide range of applications — from image captioning and visual question answering to multimodal search and AI assistants. This article offers a curated guide to learning and building VLMs, exploring key concepts in multimodality, foundational architectures, hands-on coding resources, and advanced topics like retrieval-augmented generation for multimodal inputs.
@@ -489,7 +489,7 @@ This course covers:
 
 ------------------------------
 
-### [7. How to Stay Updated with LLM Research & Industry News?](https://open.substack.com/pub/todatabeyond/p/how-to-stay-updated-with-llm-research?utm_campaign=post-expanded-share&utm_medium=web) ###
+### [7. How to Stay Updated with LLM Research & Industry News?](https://todatabeyond.com/blog/how-to-stay-updated-with-llm-research-and-industry-news) ###
 
 In the rapidly evolving landscape of Large Language Models (LLMs), staying abreast of the latest research breakthroughs and industry developments is paramount for professionals and enthusiasts alike. This blog is a comprehensive guide with a curated list of resources to meet this need. This section begins by spotlighting the pioneers and thought leaders in LLM research, providing insights into their work and contributions to the field. It then examines the key players driving innovation and applications within the LLM industry. Additionally, it explores prominent organizations dedicated to advancing LLM research and fostering collaboration within the community.
 Furthermore, the section identifies influential individuals and content creators shaping discourse and disseminating valuable insights across various platforms. It delves into the realm of newsletters and blogs, highlighting essential sources for staying updated on the latest trends and developments in LLM research and industry. Whether one is an aspiring researcher, industry practitioner, or simply intrigued by the capabilities of LLMs, this blog equips readers with the essential resources to remain informed and engaged in this dynamic domain.
@@ -546,7 +546,7 @@ Furthermore, the section identifies influential individuals and content creators
 <img width="1672" height="941" alt="ChatGPT Image Jun 6, 2026, 03_29_27 PM" src="https://github.com/user-attachments/assets/53dbe0e2-9520-44c6-8693-c515eb75d28f" />
 
 
-### [8. Best Resources to Learn Prompt Engineering](https://open.substack.com/pub/todatabeyond/p/5-best-resoruces-to-learn-prompt?utm_campaign=post-expanded-share&utm_medium=web) ###
+### [8. Best Resources to Learn Prompt Engineering](https://todatabeyond.com/blog/5-best-resources-to-learn-prompt-engineering) ###
 
 Prompt engineering, an emerging field, focuses on the development and refinement of prompts to enhance the utilization of language models (LMs) across diverse applications and research domains.
 Proficiency in prompt engineering contributes to a deeper comprehension of the strengths and weaknesses inherent in large language models (LLMs). Researchers leverage prompt engineering to enhance the performance of LLMs in tasks ranging from commonplace to intricate, including question-answering and arithmetic reasoning. Meanwhile, developers employ prompt engineering to craft resilient and efficient prompting techniques that seamlessly interface with LLMs and other tools.
@@ -560,7 +560,7 @@ Be ready to dive deep and acquire advanced skills for effectively prompting and 
 5. **[ChatGPT Prompt Engineering for Developers:](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)** In ChatGPT Prompt Engineering for Developers, you will learn how to use a large language model (LLM) to quickly build new and powerful applications. Using the OpenAI API, you’ll be able to quickly build capabilities that teach you to innovate and create value in ways that were cost-prohibitive, highly technical, or simply impossible before now. This short course, taught by Isa Fulford (OpenAI) and Andrew Ng (DeepLearning.AI), will describe how LLMs work, provide best practices for prompt engineering, and show how LLM APIs can be used in applications for a variety of tasks.
 ------------------------------
 
-### [9. Top Resources to Master Vector Databases & Building a Vector Storage](https://open.substack.com/pub/todatabeyond/p/6-resources-to-master-vector-databases?utm_campaign=post-expanded-share&utm_medium=web) ###
+### [9. Top Resources to Master Vector Databases & Building a Vector Storage](https://todatabeyond.com/blog/6-resources-to-master-vector-databases-and-building-a-vector-storage) ###
 
 <img width="4224" height="2272" alt="image" src="https://github.com/user-attachments/assets/88d51bf1-73df-4787-9222-1224162254fa" />
 
@@ -585,7 +585,7 @@ Be ready to dive deep and acquire advanced skills for effectively prompting and 
 
 ------------------------------
 
-### [10. Master RAG: From Basic Level to Advanced](https://open.substack.com/pub/todatabeyond/p/top-resources-to-master-rag-from?utm_campaign=post-expanded-share&utm_medium=web) ###
+### [10. Master RAG: From Basic Level to Advanced](https://todatabeyond.com/blog/top-resources-to-master-rag-from-basic-level-to-advanced) ###
 
 #### 10.1. Retrieval Augmented Generation Basics ####
 
@@ -686,7 +686,7 @@ Now that you have learned the foundation, master the practicalities and build cu
   
 ------------------------------
 
-### [12. Getting Started with LLM Inference Optimization: Best Resources](https://open.substack.com/pub/todatabeyond/p/getting-started-with-llm-inference?r=1sqbmi&utm_campaign=post-expanded-share&utm_medium=web)
+### [12. Getting Started with LLM Inference Optimization: Best Resources](https://todatabeyond.com/blog/getting-started-with-llm-inference-optimization-best-resources)
 
 Combining layers in transformer models makes them bigger and better at understanding language tasks. But making these big models costs a lot to train and they need a lot of memory and computer power to use afterward.
 The most popular Large Language Models (LLM) today such as ChatGPT have billions of settings and sometimes they have to handle long pieces of text, which makes them even more expensive to use.
@@ -740,7 +740,7 @@ Page](https://youtu.be/R_yhJfHKvIo?si=pdF8yvKY0FBxcpHu)
 
 ------------------------------
 
-### [13. What is LLMOps and How to Get Started With It](https://open.substack.com/pub/todatabeyond/p/what-is-llmops-and-how-to-get-started?r=1sqbmi&utm_campaign=post-expanded-share&utm_medium=web) ###
+### [13. What is LLMOps and How to Get Started With It](https://todatabeyond.com/blog/what-is-llmops-and-how-to-get-started-with-it) ###
 
 LLMOps is primarily focused on enhancing operational capabilities and establishing the necessary infrastructure for refining existing foundational models and seamlessly integrating these optimized models into products.
 Although LLMOps may not seem groundbreaking to most observers within the MLOps community, it serves as a specialized subset within the broader MLOps domain. A more specific definition can elucidate the intricate requirements involved in fine-tuning and deploying these models effectively.
@@ -765,7 +765,7 @@ When building applications with generative AI, model behavior is less predictabl
 Continuous integration, a key part of LLMOps, is the practice of making small changes to software in development and thoroughly testing them to catch issues early when they are easier to fix. With a robust automated testing pipeline, you’ll be able to isolate bugs before they accumulate — when they’re easier and less costly to fix. Automated testing lets your team focus on building new features so that you can iterate and ship products faster.
 
 ------------------------------
-### [14. Securing LLMs: Best Learning & Educational Resources](https://open.substack.com/pub/todatabeyond/p/securing-llms-best-learning-and-educational?r=1sqbmi&utm_campaign=post-expanded-share&utm_medium=web) ###
+### [14. Securing LLMs: Best Learning & Educational Resources](https://todatabeyond.com/blog/securing-llms-best-learning-and-educational-resources) ###
 
 Large Language Models (LLMs) represent a revolutionary advancement in artificial intelligence, yet their deployment introduces significant security challenges. This section provides a comprehensive resource for developers, engineers, architects, and managers seeking to fortify their understanding and defenses against potential vulnerabilities in LLM applications. These resources are indispensable for anyone involved in the development, deployment, or management of LLM applications. 
 
@@ -780,7 +780,7 @@ Large Language Models (LLMs) represent a revolutionary advancement in artificial
 - **[LLM Security: A comprehensive list of resources and papers](https://llmsecurity.net/):** LM security is the investigation of the failure modes of LLMs in use, the conditions that lead to them, and their mitigations. It contains a curated list of links to large language model security content — research, papers, and news — posted by llm_sec
 ------------------------------
 
-### [15. Deploying LLMs: Top Learning & Educational Resources to Get Started](https://open.substack.com/pub/todatabeyond/p/deploying-llms-top-learning-and-educational?r=1sqbmi&utm_campaign=post-expanded-share&utm_medium=web) ###
+### [15. Deploying LLMs: Top Learning & Educational Resources to Get Started](https://todatabeyond.com/blog/deploying-llms-top-learning-and-educational-resources-to-get-started) ###
 
 Deploying Large Language Models (LLMs) is pivotal in leveraging their capabilities across various applications, from enhancing user experiences to addressing privacy concerns. There are four distinct deployment techniques: local, demo, server, and edge deployment.
 
@@ -969,7 +969,7 @@ With Chat with RTX, you can run LLaMA and Mistral models locally on your laptop.
 
 ------------------------
 
-### [17. Master MCP: The Best Free Learning Resources](https://open.substack.com/pub/todatabeyond/p/master-mcp-the-best-free-learning?r=1sqbmi&utm_campaign=post-expanded-share&utm_medium=web)
+### [17. Master MCP: The Best Free Learning Resources](https://todatabeyond.com/blog/master-mcp-the-best-free-learning-resources)
 
 Model Context Protocol (MCP) is becoming more and more one of the most important standards in context-aware AI production. In this article, we recommend resources to break down what MCP is, why it matters, and how you can start working with it, whether you're new to it or want to learn more about it.
 From novice-friendly tutorials to tool-focused demo projects, community-created courses, and practice guides, this chapter collects the best of the best free tools that can help you become an MCP master and create AI applications seamlessly integrated with external data, tools, and services.
