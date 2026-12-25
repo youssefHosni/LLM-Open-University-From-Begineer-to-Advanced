@@ -796,7 +796,7 @@ In this section, you will explore five methods to utilize large language models 
 
 **Learning Resources:**
 
-- [5 Free Tools to Run Large Language Models (LLM) Locally on Your Laptop](https://levelup.gitconnected.com/5-free-tools-to-run-large-language-models-llm-locally-on-your-laptop-9a359f1df506)
+- [5 Free Tools to Run Large Language Models (LLM) Locally on Your Laptop](https://todatabeyond.com/blog/5-free-tools-to-run-large-language-models-locally-on-your-laptop)
 
 ### 15.2. Demo deployment ###
 
@@ -843,7 +843,7 @@ In this learning section, you will learn how to deploy LLMs on edge devices usin
 - [Bringing GenAI Offline: running SLMs like Phi-2/Phi-3 and Whisper Models on Mobile Devices](https://techcommunity.microsoft.com/t5/ai-machine-learning-blog/bringing-genai-offline-running-slm-s-like-phi-2-phi-3-and/ba-p/4128056)
 ------------------------------
 
-### [16. Five Free Tools to Run Large Language Models (LLM) Locally on Your Laptop](https://levelup.gitconnected.com/5-free-tools-to-run-large-language-models-llm-locally-on-your-laptop-9a359f1df506?sk=300f0008936ac81e2220fa4dbdb633bf) ###
+### [16. Five Free Tools to Run Large Language Models (LLM) Locally on Your Laptop](https://todatabeyond.com/blog/5-free-tools-to-run-large-language-models-locally-on-your-laptop) ###
 
 While accessing LLM-based chatbots online is simple with just an internet connection and a good browser, it comes with potential privacy risks. For example, OpenAI stores your interactions and metadata to improve its models, raising concerns for privacy-conscious users. Opting to use these models locally provides a solution for those seeking greater control over their data.
 
@@ -992,6 +992,6 @@ Save reviews to Notion. You will use the Model Context Protocol (MCP) to standar
 
 <img width="1672" height="941" alt="ChatGPT Image Jun 6, 2026, 03_35_49 PM" src="https://github.com/user-attachments/assets/6835aa21-e3ae-4d49-bcc6-1f58d9357259" />
 
-* [10 Large Language Models Projects To Build Your Portfolio](https://levelup.gitconnected.com/10-large-language-models-projects-to-build-your-portfolio-d7974569aad4?sk=d59e963806e3ccf5fdcd3b5c0f715f48)
-* [10 Guided Large Language Models Projects to Build Your Portfolio](https://levelup.gitconnected.com/10-guided-large-language-models-projects-to-build-your-portfolio-dc9bd79f09c?sk=fa1867433c0285c6f41470fba0d2198f)
+* [10 Large Language Models Projects To Build Your Portfolio](https://todatabeyond.com/blog/10-large-language-models-projects-to-build-your-portfolio)
+* [10 Guided Large Language Models Projects to Build Your Portfolio](https://todatabeyond.com/blog/10-guided-large-language-models-projects-to-build-your-portfolio)
  
