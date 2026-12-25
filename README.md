@@ -1,6 +1,8 @@
 # LLM-Open-University-From-Begineer-to-Advanced
 A complete roadmap to master LLMs for absolute beginners to advanced 
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. The book version of this roadmap, [LLM Roadmap: From Absolute Beginner to Advanced](https://todatabeyond.com/books/llm-roadmap-beginner-to-advanced), is there too, with Chapter 1 free to read online.
+
 
 [![Newsletter](https://img.shields.io/badge/Newsletter-%23006f5c.svg?style=for-the-badge&logo=substack&logoColor=FF6719)](https://youssefh.substack.com/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yousefhosni)
