@@ -14,7 +14,7 @@ A complete roadmap to master LLMs for absolute beginners to advanced
 > This repository is free and open source. The same content is also available as a published book: **LLM Roadmap: From Beginner to Advanced**.  
 > If you want to support the work behind this roadmap, you can buy the book version.
 
-[![Buy the Book](https://img.shields.io/badge/Buy%20the%20Book-LLM%20Roadmap-134DA0?style=for-the-badge&logo=bookstack&logoColor=white)](https://youssefhosni.gumroad.com/l/qigmtg)
+[![Buy the Book](https://img.shields.io/badge/Buy%20the%20Book-LLM%20Roadmap-134DA0?style=for-the-badge&logo=bookstack&logoColor=white)](https://todatabeyond.com/books/llm-roadmap-beginner-to-advanced)
 
 
 Large Language Models (LLMs) are now an important part of modern AI systems. They are used in chatbots, search systems, coding assistants, data analysis tools, agents, and many other applications. Because of this, LLM-related skills are becoming increasingly important for data scientists, machine learning engineers, AI engineers, and software developers working in the AI field.
